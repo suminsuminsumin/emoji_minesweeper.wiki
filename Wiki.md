@@ -10,3 +10,6 @@
 * 배경음악 추가
 * 배경화면 추가
 * 목숨생성
+## 주소
+* original link -> https://github.com/muan/emoji-minesweeper 
+* added leaderboard link -> https://github.com/Razow/emoji-minesweeper.git
