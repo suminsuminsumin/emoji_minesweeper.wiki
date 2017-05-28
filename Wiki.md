@@ -8,7 +8,7 @@
 * 왼쪽 트로피모양 버트으로 게임의 최고기록을 확인할 수 있다.
 ## 기능추가
 * 배경음악 추가
-* 배경화면 추가
+* 배경색 추가
 * 목숨생성
 ## 주소
 * original link -> https://github.com/muan/emoji-minesweeper 
